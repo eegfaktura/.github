@@ -36,4 +36,4 @@ flowchart TD
     click keycloak "https://github.com/eegfaktura/eegfaktura-keycloak" "Open eegfaktura-keycloak repo"
 ```
 
-📖 **Developer & maintainer documentation:** https://eegfaktura.github.io/eegfaktura-docs/ — architecture, services, auth and operations.
+📖 **Developer & maintainer documentation:** https://eegfaktura.github.io/eegfaktura-docs/ — architecture, services and auth.
