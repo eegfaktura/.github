@@ -3,8 +3,6 @@ Public repository providing all information required to run your own `eegfaktura
 
 `eegfaktura` is an open source project initiated by [Verein zur Förderung von Erneuerbaren Energiegemeinschaften](https://vfeeg.org) to provide a free management and invoicing system for Energiegemeinschaften (EEG; lit. "energy community"). All components are licensed under AGPL-3.0.
 
-📖 **Developer & maintainer documentation:** https://eegfaktura.github.io/eegfaktura-docs/ — architecture, services, auth and operations.
-
 ```mermaid
 flowchart TD
     web[eegfaktura-web] --> backend[eegfaktura-backend]
@@ -37,3 +35,5 @@ flowchart TD
     click billing "https://github.com/eegfaktura/eegfaktura-billing" "Open eegfaktura-billing repo"
     click keycloak "https://github.com/eegfaktura/eegfaktura-keycloak" "Open eegfaktura-keycloak repo"
 ```
+
+📖 **Developer & maintainer documentation:** https://eegfaktura.github.io/eegfaktura-docs/ — architecture, services, auth and operations.
